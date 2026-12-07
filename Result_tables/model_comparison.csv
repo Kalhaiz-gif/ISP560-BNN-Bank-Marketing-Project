@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1,ROC-AUC,Error rate
+BPNN (MLP),0.7977,0.3137,0.6134,0.4151,0.7652,0.2023
+Logistic Regression,0.7576,0.2714,0.6361,0.3804,0.7721,0.2424
+Random Forest,0.8684,0.4477,0.534,0.4871,0.8056,0.1316
